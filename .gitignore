@@ -1,0 +1,13 @@
+# Ignore everything by default
+*
+
+# Allow source files
+!*.cs
+
+# Allow assets
+!*.png
+!*.gif
+
+# Allow docs
+!README.md
+!.gitignore
